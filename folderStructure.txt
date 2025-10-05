@@ -1,0 +1,52 @@
+Folder PATH listing for volume New Volume
+Volume serial number is 482D-54CE
+D:\KALYAN_SELENIUMDEMOS\DEVOPS_ASSIGNMENT
+¦   .classpath
+¦   .project
+¦   folderStructure.txt
+¦   pom.xml
+¦   
++---.settings
+¦       org.eclipse.jdt.core.prefs
+¦       org.eclipse.m2e.core.prefs
+¦       
++---src
+¦   +---main
+¦   ¦   +---java
+¦   ¦   +---resources
+¦   +---test
+¦       +---java
+¦       ¦   +---SeleniumGrid
+¦       ¦           ParallelTest.java
+¦       ¦           
+¦       +---resources
+¦               testng.xml
+¦               
++---target
+    +---classes
+    +---generated-sources
+    ¦   +---annotations
+    +---generated-test-sources
+    ¦   +---test-annotations
+    +---maven-status
+    ¦   +---maven-compiler-plugin
+    ¦       +---compile
+    ¦       ¦   +---default-compile
+    ¦       ¦           inputFiles.lst
+    ¦       ¦           
+    ¦       +---testCompile
+    ¦           +---default-testCompile
+    ¦                   createdFiles.lst
+    ¦                   inputFiles.lst
+    ¦                   
+    +---surefire-reports
+    ¦       2025-09-21T02-02-03_359-jvmRun1.dump
+    ¦       2025-09-21T02-02-03_359-jvmRun1.dumpstream
+    ¦       2025-09-21T02-02-03_359.dumpstream
+    ¦       
+    +---test-classes
+        ¦   testng.xml
+        ¦   
+        +---SeleniumGrid
+                ParallelTest.class
+                
